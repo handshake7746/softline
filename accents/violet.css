@@ -1,0 +1,5 @@
+/* Softline accent: Violet. Load after softline.css. */
+:root {
+    --sl-accent: #8b5cf6;
+    --sl-on-accent: #ffffff;
+}

@@ -1,0 +1,10 @@
+/* Softline soft color: Blush. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #e1aab1;
+    --sl-on-accent: #191919;
+    --sl-primary: #e1aab1;
+    --sl-primary-hover: #cd979e;
+    --sl-on-primary: #191919;
+    --sl-ring: #e1aab1;
+}

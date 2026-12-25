@@ -1,0 +1,10 @@
+/* Softline soft color: Lavender. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #bdb3df;
+    --sl-on-accent: #191919;
+    --sl-primary: #bdb3df;
+    --sl-primary-hover: #aaa0cb;
+    --sl-on-primary: #191919;
+    --sl-ring: #bdb3df;
+}

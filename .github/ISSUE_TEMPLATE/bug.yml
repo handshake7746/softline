@@ -1,0 +1,54 @@
+name: Something looks wrong
+description: A page, button or menu looks broken with Softline
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. First, please reload the page with Ctrl+Shift+R (Cmd+Shift+R on a Mac), so your browser drops the old look.
+
+        Softline can't change the admin Dashboard or the native Android TV, Roku and Swiftfin apps.
+  - type: checkboxes
+    id: stock
+    attributes:
+      label: Is it the theme?
+      options:
+        - label: I emptied the Custom CSS box, and the problem went away.
+          required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and on which page?
+      placeholder: "On a film page, the audio menu opens behind the poster."
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: Screenshot
+      description: Drag a picture in here. Please hide your server address, user names and anything else private first.
+  - type: input
+    id: softline
+    attributes:
+      label: Softline version
+      description: It is in the first line of softline.css.
+    validations:
+      required: true
+  - type: input
+    id: jellyfin
+    attributes:
+      label: Jellyfin version
+      description: Dashboard, on the first page.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Firefox on Windows
+    validations:
+      required: true
+  - type: textarea
+    id: extras
+    attributes:
+      label: Colors, options, plugins or other CSS
+      description: Softline colors and options you added, plugins that change the web page, and any CSS of your own.

@@ -1,0 +1,5 @@
+/* Softline accent: Green. Load after softline.css. */
+:root {
+    --sl-accent: #22c55e;
+    --sl-on-accent: #0a0a0a;
+}

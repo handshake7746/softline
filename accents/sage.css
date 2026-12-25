@@ -1,0 +1,10 @@
+/* Softline soft color: Sage. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #a7c4a4;
+    --sl-on-accent: #191919;
+    --sl-primary: #a7c4a4;
+    --sl-primary-hover: #94b192;
+    --sl-on-primary: #191919;
+    --sl-ring: #a7c4a4;
+}

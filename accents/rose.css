@@ -1,0 +1,5 @@
+/* Softline accent: Rose. Load after softline.css. */
+:root {
+    --sl-accent: #f43f5e;
+    --sl-on-accent: #ffffff;
+}

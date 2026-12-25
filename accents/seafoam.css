@@ -1,0 +1,10 @@
+/* Softline soft color: Seafoam. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #94c6c2;
+    --sl-on-accent: #191919;
+    --sl-primary: #94c6c2;
+    --sl-primary-hover: #82b3af;
+    --sl-on-primary: #191919;
+    --sl-ring: #94c6c2;
+}

@@ -1,0 +1,5 @@
+/* Softline accent: Mono (no color, light gray). Load after softline.css. */
+:root {
+    --sl-accent: #e5e5e5;
+    --sl-on-accent: #0a0a0a;
+}

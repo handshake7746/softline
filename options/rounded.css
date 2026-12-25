@@ -1,0 +1,70 @@
+/* Softline option: rounded buttons. Load after softline.css.
+ *
+ * Everything you press becomes a pill or a circle: buttons, the top menu,
+ * tags, the search box and the music bar. Posters, cards, menus, lists and
+ * form fields keep their shape. Works with every accent and with the other
+ * options. Remove this file to go back. */
+
+/* The theme's own corners, kept for the rows further down */
+:root {
+    --sl-row-2xs: var(--sl-radius-2xs);
+    --sl-row-xs: var(--sl-radius-xs);
+    --sl-row-sm: var(--sl-radius-sm);
+    --sl-row-md: var(--sl-radius-md);
+}
+
+/* Softline takes its corners from these values, so changing them on the
+ * buttons is enough */
+button,
+.emby-button,
+.paper-icon-button-light,
+.emby-tabs-slider,
+.MuiButton-root,
+.MuiIconButton-root,
+.MuiChip-root,
+.MuiAvatar-root,
+.headerUserButtonRound,
+.cardOverlayFab-primary,
+.cardOverlayButtonIcon,
+.itemGenres a,
+.itemTags a,
+.itemDetailsGroup .detailsGroupItem a,
+.MuiAppBar-root .MuiFilledInput-root,
+.MuiAppBar-root .MuiOutlinedInput-root {
+    --sl-radius-2xs: 999px;
+    --sl-radius-xs: 999px;
+    --sl-radius-sm: 999px;
+    --sl-radius-md: 999px;
+}
+
+/* Rows are buttons to Jellyfin too: list and menu entries, guide cells,
+ * search suggestions and folding headings keep the theme's corners */
+.listItem,
+.actionSheetMenuItem,
+.MuiMenuItem-root,
+.MuiListItemButton-root,
+.MuiAccordionSummary-root,
+.navMenuOption,
+.programCell,
+.guide-channelHeaderCell,
+.emby-collapsible-button,
+#searchPage .searchSuggestionsList .button-link {
+    --sl-radius-2xs: var(--sl-row-2xs);
+    --sl-radius-xs: var(--sl-row-xs);
+    --sl-radius-sm: var(--sl-row-sm);
+    --sl-radius-md: var(--sl-row-md);
+}
+
+/* The large pause button on Now Playing */
+.nowPlayingPage .nowPlayingButtonsContainer .btnPlayPause.btnPlayPause {
+    border-radius: 999px !important;
+}
+
+/* The music bar, with room for its round ends */
+.appfooter.appfooter {
+    border-radius: 999px !important;
+}
+
+.nowPlayingBarTop {
+    padding-inline: 20px 12px !important;
+}

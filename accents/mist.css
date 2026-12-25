@@ -1,0 +1,10 @@
+/* Softline soft color: Mist. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #9fbedf;
+    --sl-on-accent: #191919;
+    --sl-primary: #9fbedf;
+    --sl-primary-hover: #8cabcb;
+    --sl-on-primary: #191919;
+    --sl-ring: #9fbedf;
+}

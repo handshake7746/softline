@@ -1,0 +1,10 @@
+/* Softline soft color: Clay. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #dfae94;
+    --sl-on-accent: #191919;
+    --sl-primary: #dfae94;
+    --sl-primary-hover: #cb9c82;
+    --sl-on-primary: #191919;
+    --sl-ring: #dfae94;
+}

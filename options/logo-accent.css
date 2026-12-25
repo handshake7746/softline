@@ -1,0 +1,33 @@
+/* Softline option: accent logo. Load after softline.css (and after an
+ * accent file, if you use one).
+ *
+ * Redraws the Jellyfin triangle in the top-left corner flat, in your
+ * accent colour, in place of the purple-blue gradient. It changes the
+ * top bar and the corner of the sign-in screen. Remove this file to go
+ * back to Jellyfin's own logo.
+ *
+ * The logo belongs to the Jellyfin project and is licensed CC BY-SA 4.0
+ * (github.com/jellyfin/jellyfin-ux). This redrawn shape has that license too. */
+.MuiAppBar-root a.MuiButton-root[href="#/"] > .MuiButton-startIcon {
+    position: relative;
+}
+
+.MuiAppBar-root a.MuiButton-root[href="#/"] > .MuiButton-startIcon > img {
+    opacity: 0;
+}
+
+.MuiAppBar-root a.MuiButton-root[href="#/"] > .MuiButton-startIcon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 22px;
+    height: 22px;
+    background: var(--sl-accent);
+    -webkit-mask: var(--sl-logo-mark) center / contain no-repeat;
+    mask: var(--sl-logo-mark) center / contain no-repeat;
+}
+
+:root {
+    --sl-logo-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2.9 3 18.2 17.2'%3E%3Cpath fill-rule='evenodd' d='M12 3.2c.9 0 1.6.5 2.1 1.3l6.6 12.1c.9 1.7-.3 3.6-2.2 3.6H5.5c-1.9 0-3.1-1.9-2.2-3.6L9.9 4.5c.5-.8 1.2-1.3 2.1-1.3zm0 6.3c-.4 0-.7.2-.9.6l-2.6 4.8c-.4.7.1 1.6.9 1.6h5.2c.8 0 1.3-.9.9-1.6l-2.6-4.8c-.2-.4-.5-.6-.9-.6z'/%3E%3C/svg%3E");
+}

@@ -1,0 +1,10 @@
+/* Softline soft color: Terracotta. Also colors Play, Save and the other main
+ * buttons, and the keyboard focus ring. Load after softline.css. */
+:root {
+    --sl-accent: #d9774c;
+    --sl-on-accent: #1a1209;
+    --sl-primary: #d9774c;
+    --sl-primary-hover: #e48a61;
+    --sl-on-primary: #1a1209;
+    --sl-ring: #d9774c;
+}

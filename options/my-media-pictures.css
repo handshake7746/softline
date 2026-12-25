@@ -1,0 +1,127 @@
+/* Softline option: My Media as pictures. Load after softline.css.
+ *
+ * Softline shows My Media as a compact row of shortcuts: an icon and a
+ * name per library. With this file the row shows each library's picture
+ * instead, as large 16:9 tiles the size of the Continue Watching cards,
+ * with the name underneath. Good if you've set your own library images.
+ * Remove this file to go back to the compact row.
+ *
+ * In Jellyfin's phone layout, My Media keeps Softline's two tiles per
+ * screen; a narrow browser window follows the Continue Watching cards. */
+
+/* The row: Jellyfin's own spacing, scrolling sideways when it's full */
+html.layout-desktop .homePage .itemsContainer:has(> .card:is([data-type="CollectionFolder"], [data-type="UserView"])) {
+    gap: normal;
+    padding-bottom: 0 !important;
+}
+
+/* Tiles: the same width as the other wide cards on the home page, at
+ * every window size (these are Jellyfin's own steps) */
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+    flex: 0 0 auto !important;
+    width: 72vw !important;
+    min-width: 0;
+}
+
+@media (min-width: 35em) {
+    html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+        width: 45.5vw !important;
+    }
+}
+
+@media (min-width: 48.125em), (orientation: landscape) {
+    html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+        width: 30vw !important;
+    }
+}
+
+@media (orientation: landscape) and (min-width: 48.125em), (min-width: 75em) {
+    html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+        width: 23.1vw !important;
+    }
+}
+
+@media (min-width: 100em) {
+    html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+        width: 18.7vw !important;
+    }
+}
+
+@media (min-width: 156.25em) {
+    html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) {
+        width: 15.6vw !important;
+    }
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardBox {
+    position: static;
+    display: block;
+    height: auto;
+    margin: 0.6em 1.2em 1.8em 0 !important;
+    padding: 0 !important;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    transition: none;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]):hover .cardBox {
+    background: transparent;
+}
+
+/* The picture: rounded, with the theme's hairline edge */
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardScalable {
+    position: relative !important;
+    overflow: hidden !important;
+    contain: layout style !important;
+    border-radius: var(--sl-radius) !important;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardScalable::after {
+    display: block !important;
+    border-radius: var(--sl-radius);
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) :is(.cardPadder, .blurhash-canvas) {
+    display: block !important;
+}
+
+/* On hover the edge lightens; the tile itself stays still, like the
+ * compact row */
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]):hover .cardBox:not(.visualCardBox) .cardScalable::after {
+    border-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardImageContainer {
+    width: 100% !important;
+    height: 100% !important;
+    z-index: auto;
+    justify-content: center !important;
+    padding: 0 !important;
+    background-color: var(--sl-muted) !important;
+    background-size: cover !important;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardImageContainer > * {
+    display: revert !important;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardImageContainer::before {
+    content: none;
+    display: none;
+}
+
+/* Keyboard focus: the usual ring around the picture */
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]):has(.cardImageContainer:focus-visible) .cardBox {
+    box-shadow: none !important;
+}
+
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]):has(.cardImageContainer:focus-visible) .cardBox:not(.visualCardBox) .cardScalable.cardScalable {
+    box-shadow: 0 0 0 2px var(--sl-bg), 0 0 0 4px var(--sl-ring) !important;
+}
+
+/* The name under the picture, like the other cards */
+html.layout-desktop .homePage .card:is([data-type="CollectionFolder"], [data-type="UserView"]) .cardText {
+    padding: 0.4em 0.2em 0.1em !important;
+    text-align: center !important;
+}

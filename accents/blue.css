@@ -1,0 +1,5 @@
+/* Softline accent: Blue. Load after softline.css. */
+:root {
+    --sl-accent: #3b82f6;
+    --sl-on-accent: #ffffff;
+}

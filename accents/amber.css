@@ -1,0 +1,5 @@
+/* Softline accent: Amber. Load after softline.css. */
+:root {
+    --sl-accent: #f59e0b;
+    --sl-on-accent: #0a0a0a;
+}
